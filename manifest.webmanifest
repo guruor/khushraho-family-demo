@@ -1,0 +1,9 @@
+{
+  "name": "KhushRaho — A little happier, together",
+  "short_name": "KhushRaho",
+  "description": "Tiny moments of joy for families of every size.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8ee",
+  "theme_color": "#fff8ee"
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff8ee">
+  <meta name="description" content="A little happier, together. Tiny moments of joy for families of every size.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>KhushRaho — A little happier, together</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="./" aria-label="KhushRaho home"><span class="brand-mark">खु</span> KhushRaho</a><span class="top-note">A little happier, every day.</span></header>
+    <section class="hero">
+      <p class="eyebrow">A SMALL MOMENT, A BIGGER SMILE</p>
+      <h1>A little happier,<br><em>together.</em></h1>
+      <p class="intro">No perfect plans. No pressure to perform. Just a little moment of joy with whoever’s around.</p>
+      <div class="sun" aria-hidden="true">☀</div>
+    </section>
+    <section class="panel" aria-labelledby="joining-title">
+      <div class="step"><span>01</span><span>LET’S BEGIN</span></div>
+      <h2 id="joining-title">Who’s joining us right now?</h2>
+      <p class="muted">Choose what feels right. Everyone’s welcome — even the people cheering from the sofa.</p>
+      <div class="choice-grid" id="groupChoices">
+        <button class="choice selected" data-group="1">Just me<span>A little me-time</span></button>
+        <button class="choice" data-group="2">2 people<span>A lovely little duo</span></button>
+        <button class="choice" data-group="3-5">3–5 people<span>Small family circle</span></button>
+        <button class="choice" data-group="6-10">6–10 people<span>Bring on the gang</span></button>
+        <button class="choice" data-group="10+">10+ people<span>Full house energy</span></button>
+      </div>
+      <div class="rule"></div>
+      <div class="step"><span>02</span><span>WHAT WOULD FEEL GOOD?</span></div>
+      <h2>Pick the mood of the moment.</h2>
+      <div class="mood-grid" id="moodChoices">
+        <button class="mood selected" data-mood="laugh">😄 <span>Have a laugh</span></button>
+        <button class="mood" data-mood="move">🕺 <span>Move a little</span></button>
+        <button class="mood" data-mood="calm">🌿 <span>Feel calmer</span></button>
+        <button class="mood" data-mood="connect">💛 <span>Connect</span></button>
+        <button class="mood" data-mood="surprise">🎲 <span>Surprise us</span></button>
+      </div>
+      <button class="primary" id="findActivity">Find our little happy moment <span>→</span></button>
+    </section>
+    <section class="result" id="result" hidden aria-live="polite">
+      <div class="result-top"><span class="eyebrow">YOUR LITTLE HAPPY MOMENT</span><span class="duration" id="duration"></span></div>
+      <div class="activity-emoji" id="activityEmoji">😄</div>
+      <h2 id="activityTitle"></h2>
+      <p id="activityDescription"></p>
+      <div class="howto"><h3>How to play</h3><ol id="activitySteps"></ol></div>
+      <p class="gentle" id="gentleNote"></p>
+      <div class="result-actions"><button class="primary" id="another">Try another →</button><button class="secondary" id="finish">That’s enough for today</button></div>
+    </section>
+    <footer><p>One family, any size. Everyone included.</p><span>Made for the little moments that make life feel good.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
